@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="E-commerce Platform">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4c1d95"/>
+      <stop offset="100%" style="stop-color:#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect x="120" y="80" width="560" height="290" rx="16" fill="#1e293b" opacity="0.6"/>
+  <rect x="150" y="110" width="200" height="120" rx="8" fill="#6366f1" opacity="0.8"/>
+  <rect x="370" y="110" width="280" height="24" rx="4" fill="#94a3b8" opacity="0.5"/>
+  <rect x="370" y="150" width="240" height="16" rx="4" fill="#64748b" opacity="0.4"/>
+  <rect x="370" y="180" width="180" height="16" rx="4" fill="#64748b" opacity="0.3"/>
+  <rect x="150" y="260" width="500" height="80" rx="8" fill="#312e81" opacity="0.7"/>
+  <text x="400" y="420" text-anchor="middle" fill="#c4b5fd" font-family="system-ui,sans-serif" font-size="22" font-weight="600">E-Commerce Platform</text>
+</svg>
